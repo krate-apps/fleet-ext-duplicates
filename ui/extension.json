@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "extensionId": "org.fleet.duplicates",
+  "pages": [
+    {
+      "id": "duplicates",
+      "title": "Duplicate Finder",
+      "route": "/ext/org.fleet.duplicates/duplicates"
+    }
+  ],
+  "actions": [
+    {
+      "id": "scan-now",
+      "label": "Scan duplicates",
+      "target": "global",
+      "primary": true
+    },
+    {
+      "id": "list-report",
+      "label": "Show report",
+      "target": "global"
+    },
+    {
+      "id": "clear-report",
+      "label": "Clear report",
+      "target": "global",
+      "confirm": true,
+      "danger": true
+    }
+  ],
+  "panels": [
+    {
+      "id": "duplicates",
+      "title": "Duplicate Finder",
+      "placement": "settings"
+    }
+  ],
+  "forms": [
+    {
+      "id": "dupes-settings",
+      "title": "Duplicate Finder",
+      "fields": [
+        {
+          "name": "enabled",
+          "label": "Enabled (auto poll)",
+          "kind": "boolean",
+          "help": "Master switch for this worker."
+        },
+        {
+          "name": "intervalSec",
+          "label": "Poll interval (seconds)",
+          "kind": "number",
+          "required": true,
+          "help": "How often the worker wakes up.",
+          "placeholder": "60",
+          "advanced": true
+        },
+        {
+          "name": "fingerprintEnabled",
+          "label": "Enable light content fingerprint (size + first/last bytes)",
+          "kind": "boolean"
+        },
+        {
+          "name": "fingerprintBytes",
+          "label": "Fingerprint window (bytes)",
+          "kind": "number"
+        }
+      ],
+      "description": "Spot duplicate torrents across clients before they waste space."
+    },
+    {
+      "id": "dupes-hardlink",
+      "title": "Apply hardlink (confirmed)",
+      "fields": [
+        {
+          "name": "from",
+          "label": "Source path (keep)",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/old"
+        },
+        {
+          "name": "to",
+          "label": "Destination path (new link)",
+          "kind": "text",
+          "required": true,
+          "placeholder": "/data/new"
+        },
+        {
+          "name": "confirm",
+          "label": "Confirm hardlink write",
+          "kind": "boolean",
+          "advanced": true
+        }
+      ],
+      "description": "Adjust Apply hardlink (confirmed) — essentials first, extras under More options."
+    }
+  ]
+}

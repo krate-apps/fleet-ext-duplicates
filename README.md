@@ -12,16 +12,56 @@
 </p>
 
 <p align="center">
+  <a href="#configuration">Configuration</a> ·
   <a href="#install">Install</a> ·
   <a href="https://github.com/krate-apps/fleet">Fleet</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket">Official bucket</a> ·
   <a href="https://github.com/krate-apps/fleet-official-bucket/blob/main/extensions.md">All extensions</a> ·
   <a href="https://github.com/krate-apps/fleet/blob/main/docs/developer/create-extension.md">Create an extension</a>
+
 </p>
 
 ---
 
 <p align="center"><code>org.fleet.duplicates</code> · official Fleet extension · SDK worker package</p>
+
+
+<!-- fleet-config:start -->
+## Configuration
+
+Turn this extension **on/off** with **Extensions → Activate / Deactivate**. There is no separate Enabled checkbox in settings; Apply only saves options. After a Fleet host upgrade, use **Reload workers** if RPC returns `extension worker not active`.
+
+### Parameters
+
+#### Duplicate Finder
+
+Spot duplicate torrents across clients before they waste space.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Poll interval (seconds) (`intervalSec`) | number | yes | How often the worker wakes up. Placeholder: `60` Advanced (under More options). |
+| Enable light content fingerprint (size + first/last bytes) (`fingerprintEnabled`) | boolean | no | — |
+| Fingerprint window (bytes) (`fingerprintBytes`) | number | no | — |
+
+#### Apply hardlink (confirmed)
+
+Adjust Apply hardlink (confirmed) — essentials first, extras under More options.
+
+| Parameter | Type | Required | Notes |
+| --- | --- | --- | --- |
+| Source path (keep) (`from`) | text | yes | Placeholder: `/data/old` |
+| Destination path (new link) (`to`) | text | yes | Placeholder: `/data/new` |
+| Confirm hardlink write (`confirm`) | boolean | no | Advanced (under More options). |
+
+### Actions
+
+| Action | Notes |
+| --- | --- |
+| Scan duplicates | Primary; Target: `global` |
+| Show report | Target: `global` |
+| Clear report | Destructive; Asks for confirmation; Target: `global` |
+
+<!-- fleet-config:end -->
 
 ## Install
 

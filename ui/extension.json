@@ -1,28 +1,28 @@
 {
-  "schema": 1,
+  "schema": 2,
   "extensionId": "org.fleet.duplicates",
   "pages": [
     {
       "id": "duplicates",
-      "title": "Duplicate Finder",
+      "title": "pages.duplicates.title",
       "route": "/ext/org.fleet.duplicates/duplicates"
     }
   ],
   "actions": [
     {
       "id": "scan-now",
-      "label": "Scan duplicates",
+      "label": "actions.scan-now.label",
       "target": "global",
       "primary": true
     },
     {
       "id": "list-report",
-      "label": "Show report",
+      "label": "actions.list-report.label",
       "target": "global"
     },
     {
       "id": "clear-report",
-      "label": "Clear report",
+      "label": "actions.clear-report.label",
       "target": "global",
       "confirm": true,
       "danger": true
@@ -31,69 +31,69 @@
   "panels": [
     {
       "id": "duplicates",
-      "title": "Duplicate Finder",
+      "title": "panels.duplicates.title",
       "placement": "settings"
     }
   ],
   "forms": [
     {
       "id": "dupes-settings",
-      "title": "Duplicate Finder",
+      "title": "forms.dupes-settings.title",
       "fields": [
         {
           "name": "enabled",
-          "label": "Enabled (auto poll)",
+          "label": "forms.dupes-settings.fields.enabled.label",
           "kind": "boolean",
-          "help": "Master switch for this worker."
+          "help": "forms.dupes-settings.fields.enabled.help"
         },
         {
           "name": "intervalSec",
-          "label": "Poll interval (seconds)",
+          "label": "forms.dupes-settings.fields.intervalSec.label",
           "kind": "number",
           "required": true,
-          "help": "How often the worker wakes up.",
-          "placeholder": "60",
+          "help": "forms.dupes-settings.fields.intervalSec.help",
+          "placeholder": "forms.dupes-settings.fields.intervalSec.placeholder",
           "advanced": true
         },
         {
           "name": "fingerprintEnabled",
-          "label": "Enable light content fingerprint (size + first/last bytes)",
+          "label": "forms.dupes-settings.fields.fingerprintEnabled.label",
           "kind": "boolean"
         },
         {
           "name": "fingerprintBytes",
-          "label": "Fingerprint window (bytes)",
+          "label": "forms.dupes-settings.fields.fingerprintBytes.label",
           "kind": "number"
         }
       ],
-      "description": "Spot duplicate torrents across clients before they waste space."
+      "description": "forms.dupes-settings.description"
     },
     {
       "id": "dupes-hardlink",
-      "title": "Apply hardlink (confirmed)",
+      "title": "forms.dupes-hardlink.title",
       "fields": [
         {
           "name": "from",
-          "label": "Source path (keep)",
+          "label": "forms.dupes-hardlink.fields.from.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/old"
+          "placeholder": "forms.dupes-hardlink.fields.from.placeholder"
         },
         {
           "name": "to",
-          "label": "Destination path (new link)",
+          "label": "forms.dupes-hardlink.fields.to.label",
           "kind": "text",
           "required": true,
-          "placeholder": "/data/new"
+          "placeholder": "forms.dupes-hardlink.fields.to.placeholder"
         },
         {
           "name": "confirm",
-          "label": "Confirm hardlink write",
+          "label": "forms.dupes-hardlink.fields.confirm.label",
           "kind": "boolean",
           "advanced": true
         }
       ],
-      "description": "Adjust Apply hardlink (confirmed) — essentials first, extras under More options."
+      "description": "forms.dupes-hardlink.description"
     }
   ]
 }

@@ -1,0 +1,23 @@
+{
+  "actions.clear-report.label": "Effacer le rapport",
+  "actions.list-report.label": "Afficher le rapport",
+  "actions.scan-now.label": "Scanner les doublons",
+  "forms.dupes-hardlink.description": "Adjust Appliquer hardlink (confirmed) — essentials first, extras under Plus d’options.",
+  "forms.dupes-hardlink.fields.confirm.label": "Confirmer hardlink write",
+  "forms.dupes-hardlink.fields.from.label": "Source chemin (keep)",
+  "forms.dupes-hardlink.fields.from.placeholder": "/data/old",
+  "forms.dupes-hardlink.fields.to.label": "Destination chemin (new link)",
+  "forms.dupes-hardlink.fields.to.placeholder": "/data/new",
+  "forms.dupes-hardlink.title": "Appliquer hardlink (confirmed)",
+  "forms.dupes-settings.description": "Repère les torrents en double entre clients avant qu’ils n’occupent de l’espace.",
+  "forms.dupes-settings.fields.enabled.help": "Interrupteur principal de ce worker.",
+  "forms.dupes-settings.fields.enabled.label": "Activé (auto poll)",
+  "forms.dupes-settings.fields.fingerprintBytes.label": "Fenêtre d’empreinte (octets)",
+  "forms.dupes-settings.fields.fingerprintEnabled.label": "Activer l’empreinte légère du contenu (taille + premiers/derniers octets)",
+  "forms.dupes-settings.fields.intervalSec.help": "Fréquence de réveil du worker.",
+  "forms.dupes-settings.fields.intervalSec.label": "Poll intervalle (secondes)",
+  "forms.dupes-settings.fields.intervalSec.placeholder": "60",
+  "forms.dupes-settings.title": "Détection de doublons",
+  "pages.duplicates.title": "Détection de doublons",
+  "panels.duplicates.title": "Détection de doublons"
+}

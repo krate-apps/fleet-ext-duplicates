@@ -1,0 +1,23 @@
+{
+  "actions.clear-report.label": "Clear report",
+  "actions.list-report.label": "Show report",
+  "actions.scan-now.label": "Scan duplicates",
+  "forms.dupes-hardlink.description": "Adjust Apply hardlink (confirmed) — essentials first, extras under More options.",
+  "forms.dupes-hardlink.fields.confirm.label": "Confirm hardlink write",
+  "forms.dupes-hardlink.fields.from.label": "Source path (keep)",
+  "forms.dupes-hardlink.fields.from.placeholder": "/data/old",
+  "forms.dupes-hardlink.fields.to.label": "Destination path (new link)",
+  "forms.dupes-hardlink.fields.to.placeholder": "/data/new",
+  "forms.dupes-hardlink.title": "Apply hardlink (confirmed)",
+  "forms.dupes-settings.description": "Spot duplicate torrents across clients before they waste space.",
+  "forms.dupes-settings.fields.enabled.help": "Master switch for this worker.",
+  "forms.dupes-settings.fields.enabled.label": "Enabled (auto poll)",
+  "forms.dupes-settings.fields.fingerprintBytes.label": "Fingerprint window (bytes)",
+  "forms.dupes-settings.fields.fingerprintEnabled.label": "Enable light content fingerprint (size + first/last bytes)",
+  "forms.dupes-settings.fields.intervalSec.help": "How often the worker wakes up.",
+  "forms.dupes-settings.fields.intervalSec.label": "Poll interval (seconds)",
+  "forms.dupes-settings.fields.intervalSec.placeholder": "60",
+  "forms.dupes-settings.title": "Duplicate Finder",
+  "pages.duplicates.title": "Duplicate Finder",
+  "panels.duplicates.title": "Duplicate Finder"
+}
